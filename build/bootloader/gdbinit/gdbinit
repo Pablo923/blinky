@@ -1,2 +1,0 @@
-source /workspaces/test-container/blinky/build/bootloader/gdbinit/symbols
-source /workspaces/test-container/blinky/build/bootloader/gdbinit/connect
