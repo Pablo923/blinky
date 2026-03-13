@@ -1,0 +1,2 @@
+source /workspaces/test-container/blinky/blinky/build/gdbinit/symbols
+source /workspaces/test-container/blinky/blinky/build/gdbinit/connect
